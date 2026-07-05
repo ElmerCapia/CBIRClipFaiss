@@ -1,0 +1,263 @@
+.module03-page {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.module03-hero {
+  display: grid;
+  grid-template-columns: 1.5fr auto;
+  align-items: center;
+  gap: 30px;
+  background: linear-gradient(135deg, #111827, #312e81);
+}
+
+.module03-badge {
+  display: inline-block;
+  background: rgba(167, 139, 250, 0.16);
+  color: #c4b5fd;
+  border: 1px solid rgba(196, 181, 253, 0.35);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.module03-hero h2 {
+  color: white;
+  margin-bottom: 14px;
+}
+
+.module03-main-button {
+  background: linear-gradient(135deg, #7c3aed, #38bdf8);
+  color: white;
+  padding: 15px 28px;
+  border-radius: 999px;
+  font-weight: bold;
+  min-width: 210px;
+}
+
+.module03-main-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.module03-story h2 {
+  margin-bottom: 22px;
+}
+
+.module03-story-flow {
+  display: flex;
+  align-items: stretch;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.module03-story-flow div {
+  background: #020617;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px;
+  min-width: 220px;
+  flex: 1;
+}
+
+.module03-story-flow div.active {
+  border-color: #a78bfa;
+  background: rgba(124, 58, 237, 0.18);
+}
+
+.module03-story-flow strong {
+  display: block;
+  color: #a78bfa;
+  margin-bottom: 8px;
+}
+
+.module03-story-flow span {
+  color: var(--text2);
+}
+
+.module03-story-flow b {
+  display: flex;
+  align-items: center;
+  color: #a78bfa;
+  font-size: 28px;
+}
+
+.module03-empty {
+  border-left: 6px solid #a78bfa;
+}
+
+.module03-main-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.module03-preview {
+  width: 100%;
+  max-height: 340px;
+  object-fit: contain;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: #020617;
+  margin-top: 18px;
+}
+
+.module03-note {
+  margin-top: 14px;
+  color: var(--text3);
+  font-size: 14px;
+}
+
+.module03-vector-box,
+.module03-equation {
+  margin-top: 20px;
+  background: #020617;
+  border: 1px solid #a78bfa;
+  color: var(--warning);
+  border-radius: 18px;
+  padding: 18px;
+  font-family: Consolas, monospace;
+  text-align: center;
+}
+
+.module03-transform {
+  display: flex;
+  align-items: stretch;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.module03-transform div {
+  background: #020617;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px;
+  flex: 1;
+  min-width: 180px;
+  text-align: center;
+}
+
+.module03-transform div span {
+  display: block;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.module03-transform div strong {
+  display: block;
+  color: #a78bfa;
+  margin-bottom: 8px;
+}
+
+.module03-transform b {
+  display: flex;
+  align-items: center;
+  color: #a78bfa;
+  font-size: 28px;
+}
+
+.module03-components {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(125px, 1fr));
+  gap: 14px;
+}
+
+.module03-component {
+  background: #020617;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.module03-component span {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.module03-component strong {
+  font-family: Consolas, monospace;
+  color: white;
+}
+
+.module03-component.positive span {
+  color: #38bdf8;
+}
+
+.module03-component.negative span {
+  color: #fb7185;
+}
+
+.module03-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.module03-bar-row {
+  display: grid;
+  grid-template-columns: 70px 1fr 110px;
+  align-items: center;
+  gap: 14px;
+}
+
+.module03-bar-row span {
+  color: #a78bfa;
+  font-weight: bold;
+}
+
+.module03-bar-row strong {
+  color: var(--warning);
+  font-family: Consolas, monospace;
+}
+
+.module03-bar-axis {
+  height: 15px;
+  background: #020617;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.module03-bar {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.module03-bar.positive {
+  background: linear-gradient(90deg, #2563eb, #38bdf8);
+}
+
+.module03-bar.negative {
+  background: linear-gradient(90deg, #dc2626, #fb923c);
+}
+
+.module03-meaning-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.module03-meaning-grid div {
+  background: #020617;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px;
+}
+
+.module03-meaning-grid h3 {
+  color: #a78bfa;
+  margin-bottom: 10px;
+}
+
+.module03-education {
+  border-left: 6px solid #a78bfa;
+}
+
+.module03-education p {
+  margin-bottom: 12px;
+}

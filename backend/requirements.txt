@@ -1,0 +1,10 @@
+flask
+flask-cors
+gunicorn
+numpy
+pillow
+opencv-python-headless
+torch
+transformers
+faiss-cpu
+scikit-learn

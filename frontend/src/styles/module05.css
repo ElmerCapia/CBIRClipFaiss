@@ -1,0 +1,236 @@
+.module05-page {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.module05-hero {
+  background: linear-gradient(135deg, #111827, #14532d);
+}
+
+.module05-badge {
+  display: inline-block;
+  background: rgba(34, 197, 94, 0.16);
+  color: #86efac;
+  border: 1px solid rgba(134, 239, 172, 0.35);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.module05-hero h2 {
+  color: white;
+  margin-bottom: 14px;
+}
+
+.module05-flow {
+  display: flex;
+  align-items: stretch;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.module05-flow div {
+  background: #020617;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.module05-flow div.active {
+  border-color: #86efac;
+  background: rgba(34, 197, 94, 0.12);
+}
+
+.module05-flow strong {
+  display: block;
+  color: #86efac;
+  margin-bottom: 8px;
+}
+
+.module05-flow span {
+  color: var(--text2);
+}
+
+.module05-flow b {
+  display: flex;
+  align-items: center;
+  color: #86efac;
+  font-size: 28px;
+}
+
+.module05-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 25px;
+}
+
+.module05-equation {
+  margin-top: 20px;
+  background: #020617;
+  border: 1px solid #86efac;
+  color: var(--warning);
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+  font-family: Consolas, monospace;
+}
+
+.module05-note {
+  margin-top: 14px;
+  color: var(--text3);
+  font-size: 14px;
+}
+
+.module05-query-card {
+  background: #020617;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 24px;
+  text-align: center;
+}
+
+.module05-query-symbol {
+  font-size: 64px;
+  color: var(--warning);
+  margin-bottom: 16px;
+  text-shadow: 0 0 18px rgba(250, 204, 21, 0.8);
+}
+
+.module05-map {
+  margin-top: 20px;
+  background: #020617;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.module05-svg {
+  width: 100%;
+  min-height: 440px;
+}
+
+.module05-axis {
+  stroke: rgba(148, 163, 184, 0.35);
+  stroke-width: 1;
+}
+
+.module05-ring {
+  fill: none;
+  stroke-width: 1.5;
+}
+
+.module05-ring.ring1 {
+  stroke: rgba(34, 197, 94, 0.45);
+}
+
+.module05-ring.ring2 {
+  stroke: rgba(56, 189, 248, 0.3);
+}
+
+.module05-ring.ring3 {
+  stroke: rgba(148, 163, 184, 0.25);
+}
+
+.module05-star {
+  fill: #facc15;
+  font-size: 34px;
+  filter: drop-shadow(0 0 8px #facc15);
+}
+
+.module05-query-label {
+  fill: #facc15;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.module05-point {
+  fill: #22c55e;
+  stroke: white;
+  stroke-width: 2;
+  filter: drop-shadow(0 0 6px rgba(34, 197, 94, 0.8));
+}
+
+.module05-point-label {
+  fill: #e5e7eb;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.module05-neighbors {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.module05-neighbor-card {
+  background: #020617;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 14px;
+}
+
+.module05-neighbor-card img {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+
+.module05-neighbor-card div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.module05-neighbor-card strong {
+  color: #86efac;
+  font-size: 20px;
+}
+
+.module05-neighbor-card span {
+  color: var(--success);
+  font-weight: bold;
+}
+
+.module05-neighbor-card p {
+  margin-top: 8px;
+  color: var(--text3);
+  font-size: 12px;
+  word-break: break-all;
+}
+
+.module05-education {
+  border-left: 6px solid #86efac;
+}
+
+.module05-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 20px 0;
+}
+
+.module05-summary div {
+  background: #020617;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.module05-summary strong {
+  display: block;
+  color: #86efac;
+  margin-bottom: 8px;
+}
+
+.module05-summary span {
+  color: var(--text2);
+}
